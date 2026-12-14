@@ -2,8 +2,6 @@
 
 ## Doing
 
-- Check the bundled entries against the published Rockshin One 0.2.0 package.
-
 ## Next
 
 - Verify pairing and message delivery with live WeChat and Lark accounts.
@@ -14,7 +12,7 @@
 
 ## Done
 
-- 2026-12-14 · Listed Remote control, WeChat ClawBot, Lark and Agent count for Rockshin One.
+- 2026-12-14 · [Verified](reviews/one-0.2.0.md) the four entries against the published Rockshin One 0.2.0 package.
 
 ## Known issues
 

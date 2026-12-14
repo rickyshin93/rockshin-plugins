@@ -1,10 +1,11 @@
 # Rockshin One 0.2.0 · 插件验证记录
 
-2026-12-14 · macOS / Apple Silicon · Plugin API 1
+2026-12-14 · macOS / Apple Silicon · Plugin API 1 · [下载 One 0.2.0](https://github.com/rickyshin93/rockshin-one-releases/releases/tag/v0.2.0)
 
 | 检查项目 | 结果 |
 | --- | --- |
-| 四个条目 | 已核对本机构建包内的插件 ID、版本、平台、能力和权限。 |
+| 四个条目 | 逐一对照发布包中的 plugin.json，四个条目的 ID、版本、平台、能力和权限全部一致。 |
+| 正式发布包 | 已核对三个发布附件的 SHA-256，验证更新包的 Ed25519 签名。DMG 与更新包中的应用内容一致。 |
 | 安装与运行 | 内置目录、安装更新、进程退出、超时隔离和会话控制的自动化测试通过。 |
 | 手机控制 | 模拟微信消息，经真实 Codex CLI 与本地模拟模型完成两轮任务，验证了本机草稿保护。 |
 | 微信、Lark / 飞书 | 离线协议和消息处理测试通过。真实账号配对、收发与中断尚未验收。 |
