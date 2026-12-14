@@ -4,7 +4,7 @@
   "distribution": "bundled",
   "host": {
     "name": "Rockshin One",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "manifest": {
     "id": "rockshin.im.lark",

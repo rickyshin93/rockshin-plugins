@@ -4,11 +4,11 @@
   "distribution": "bundled",
   "host": {
     "name": "Rockshin One",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "manifest": {
     "id": "rockshin.im.weixin",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "api": 1,
     "platform": "darwin-arm64",
     "contributes": {

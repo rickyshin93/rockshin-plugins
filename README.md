@@ -1,28 +1,28 @@
 # Rockshin Plugins
 
-Rockshin 系列应用的公开插件市场。首批四个插件随 **Rockshin One 0.2.0** 提供，支持 Apple Silicon Mac，要求 macOS 13 或更高版本。
+Rockshin 系列应用的公开插件市场。以下四个插件随 **Rockshin One 0.2.1** 提供，支持 Apple Silicon Mac，要求 macOS 13 或更高版本。
 
-[下载 Rockshin One](https://github.com/rickyshin93/rockshin-one-releases/releases/latest) · [本版验证记录](reviews/one-0.2.0.md) · [反馈问题](https://github.com/rickyshin93/rockshin-plugins/issues)
+[下载 Rockshin One](https://github.com/rickyshin93/rockshin-one-releases/releases/latest) · [本版验证记录](reviews/one-0.2.1.md) · [反馈问题](https://github.com/rickyshin93/rockshin-plugins/issues)
 
 | 插件 | 版本 | 用途与权限 |
 | --- | --- | --- |
-| [远程控制](entries/rockshin.remote-control/entry.json) | 1.0.0 | 在手机上查看会话、创建任务、发送指令和停止任务。按项目授权，Full Access 需在 Mac 上单独开启。 |
-| [微信 ClawBot](entries/rockshin.im.weixin/entry.json) | 1.0.1 | 扫码连接微信，收发私聊消息。需要访问本渠道的账号凭据。 |
+| [远程控制](entries/rockshin.remote-control/entry.json) | 1.0.1 | 在手机上查看会话、创建任务、发送指令和停止任务。按项目授权，Full Access 需在 Mac 上单独开启。 |
+| [微信 ClawBot](entries/rockshin.im.weixin/entry.json) | 1.0.2 | 扫码连接微信，收发私聊消息。需要访问本渠道的账号凭据。 |
 | [Lark / 飞书](entries/rockshin.im.lark/entry.json) | 1.0.0 | 通过机器人长连接收发私聊消息。需要访问本渠道的账号凭据。 |
 | [会话统计](entries/rockshin.example.counter/entry.json) | 1.0.0 | 只读统计忙碌的 Agent 会话，可离线试用。 |
 
 ## 从手机使用 One
 
-1. 打开 One 的「设置 → 插件」，安装并启用「远程控制」，再选择一个消息渠道。
-2. 微信用户扫码连接。Lark 或飞书用户需先为机器人开启长连接、私聊接收与回复权限，在 One 中配置对应服务。
+1. 打开 One 的「设置 → 插件」，安装并启用「远程控制」，选择默认 Agent（Codex 或 Claude），再选择一个消息渠道。
+2. 微信用户扫码后，在手机上确认。One 显示「连接成功 · 等待配对」后进行下一步。Lark 或飞书用户需先为机器人开启长连接、私聊接收与回复权限，在 One 中配置对应服务。
 3. 私聊机器人，发送 One 显示的 `/pair …` 指令。在 Mac 上确认发送者，为指定项目选择权限。初次使用建议先选「仅看状态」。
-4. 发送 `/projects` 查看已授权项目。需要执行任务时，在 Mac 上选择「允许操作」，再用 `/list` 查看会话，或用 `/new codex P1` 为项目 P1 新建会话。
+4. 发送 `/projects` 查看已授权项目。需要执行任务时，在 Mac 上选择「允许操作」，再用 `/list` 查看会话，或用 `/new P1` 按默认选择为项目 P1 新建会话。用 `/new claude P1` 或 `/new codex P1` 可单独指定本次的 Agent。
 
 每个插件独立运行。Full Access 允许 Agent 在项目目录外操作，请按需启用。真实账号的消息投递仍待验证。
 
 ## 如何安装和更新
 
-本仓库公开展示条目、权限和审核记录。One 0.2.0 从应用自带的签名目录安装插件。升级 One 后，如出现「更新」提示，请停用或断开插件再更新。更新保留已保存的账号凭据。
+本仓库公开展示条目、权限和审核记录。One 从应用自带的签名目录安装插件。从 0.2.0 升级到 0.2.1 后，请在「设置 → 插件 → 已安装」中更新「远程控制」和「微信 ClawBot」。升级 One 后，如出现「更新」提示，请停用或断开插件再更新。更新保留已保存的账号凭据。
 
 This directory lists the official plugins bundled with Rockshin One. Install them in **Settings → Plugins**. Standalone downloads and online installation are not available yet.
 

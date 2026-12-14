@@ -4,11 +4,11 @@
   "distribution": "bundled",
   "host": {
     "name": "Rockshin One",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "manifest": {
     "id": "rockshin.remote-control",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "api": 1,
     "platform": "darwin-arm64",
     "requires": [
