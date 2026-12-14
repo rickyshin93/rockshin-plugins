@@ -1,0 +1,41 @@
+{
+  "name": "Remote control",
+  "maintainer": "rickyshin93",
+  "distribution": "bundled",
+  "host": {
+    "name": "Rockshin One",
+    "version": "0.2.0"
+  },
+  "manifest": {
+    "id": "rockshin.remote-control",
+    "version": "1.0.0",
+    "api": 1,
+    "platform": "darwin-arm64",
+    "requires": [
+      "im.channel@1",
+      "agent.sessions@1",
+      "agent.turns@1"
+    ],
+    "optional": [
+      "agent.full-access@1",
+      "agent.approval@1"
+    ],
+    "contributes": {
+      "app.settings@1": [
+        {
+          "id": "remote",
+          "titleKey": "remote.title"
+        }
+      ]
+    },
+    "permissions": [
+      "im.receive",
+      "im.reply",
+      "sessions.read",
+      "sessions.create",
+      "turns.submit",
+      "turns.stop",
+      "sessions.fullAccess"
+    ]
+  }
+}

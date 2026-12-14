@@ -1,0 +1,29 @@
+{
+  "name": "Agent count",
+  "maintainer": "rickyshin93",
+  "distribution": "bundled",
+  "host": {
+    "name": "Rockshin One",
+    "version": "0.2.0"
+  },
+  "manifest": {
+    "id": "rockshin.example.counter",
+    "version": "1.0.0",
+    "api": 1,
+    "platform": "darwin-arm64",
+    "requires": [
+      "agent.sessions@1"
+    ],
+    "contributes": {
+      "app.commands@1": [
+        {
+          "id": "count-running",
+          "titleKey": "count-running.title"
+        }
+      ]
+    },
+    "permissions": [
+      "sessions.read"
+    ]
+  }
+}

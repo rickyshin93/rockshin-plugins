@@ -1,0 +1,26 @@
+{
+  "name": "Lark / 飞书",
+  "maintainer": "rickyshin93",
+  "distribution": "bundled",
+  "host": {
+    "name": "Rockshin One",
+    "version": "0.2.0"
+  },
+  "manifest": {
+    "id": "rockshin.im.lark",
+    "version": "1.0.0",
+    "api": 1,
+    "platform": "darwin-arm64",
+    "contributes": {
+      "im.channel@1": [
+        {
+          "id": "lark",
+          "titleKey": "lark.title"
+        }
+      ]
+    },
+    "permissions": [
+      "account.credentials"
+    ]
+  }
+}

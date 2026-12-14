@@ -1,0 +1,26 @@
+{
+  "name": "WeChat ClawBot",
+  "maintainer": "rickyshin93",
+  "distribution": "bundled",
+  "host": {
+    "name": "Rockshin One",
+    "version": "0.2.0"
+  },
+  "manifest": {
+    "id": "rockshin.im.weixin",
+    "version": "1.0.1",
+    "api": 1,
+    "platform": "darwin-arm64",
+    "contributes": {
+      "im.channel@1": [
+        {
+          "id": "weixin",
+          "titleKey": "weixin.title"
+        }
+      ]
+    },
+    "permissions": [
+      "account.credentials"
+    ]
+  }
+}
