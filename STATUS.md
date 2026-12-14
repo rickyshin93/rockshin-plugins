@@ -12,6 +12,8 @@
 
 ## Done
 
+- 2026-12-15 · [Verified One 0.2.2](reviews/one-0.2.2.md) with the new channel cards and in-place updates for all four packages from 0.2.1.
+
 - 2026-12-14 · [Verified One 0.2.1](reviews/one-0.2.1.md) with WeChat 1.0.2 and Remote control 1.0.1, including in-place updates from One 0.2.0.
 
 - 2026-12-14 · [Verified](reviews/one-0.2.0.md) the four entries against the published Rockshin One 0.2.0 package.

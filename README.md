@@ -1,8 +1,8 @@
 # Rockshin Plugins
 
-Rockshin 系列应用的公开插件市场。以下四个插件随 **Rockshin One 0.2.1** 提供，支持 Apple Silicon Mac，要求 macOS 13 或更高版本。
+Rockshin 系列应用的公开插件市场。以下四个插件随 **Rockshin One 0.2.2** 提供，支持 Apple Silicon Mac，要求 macOS 13 或更高版本。
 
-[下载 Rockshin One](https://github.com/rickyshin93/rockshin-one-releases/releases/latest) · [本版验证记录](reviews/one-0.2.1.md) · [反馈问题](https://github.com/rickyshin93/rockshin-plugins/issues)
+[下载 Rockshin One](https://github.com/rickyshin93/rockshin-one-releases/releases/latest) · [本版验证记录](reviews/one-0.2.2.md) · [反馈问题](https://github.com/rickyshin93/rockshin-plugins/issues)
 
 | 插件 | 版本 | 用途与权限 |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ Rockshin 系列应用的公开插件市场。以下四个插件随 **Rockshin On
 ## 从手机使用 One
 
 1. 打开 One 的「设置 → 插件」，安装并启用「远程控制」，选择默认 Agent（Codex 或 Claude），再选择一个消息渠道。
-2. 微信用户扫码后，在手机上确认。One 显示「连接成功 · 等待配对」后进行下一步。Lark 或飞书用户需先为机器人开启长连接、私聊接收与回复权限，在 One 中配置对应服务。
+2. 打开微信卡片开关，扫码并在手机上确认。倒计时结束前可刷新二维码或取消绑定。One 显示「连接成功 · 等待配对」后进行下一步。Lark 或飞书用户需先为机器人开启长连接、私聊接收与回复权限，打开卡片开关，选择服务并填写应用凭据，或使用已保存的账号。
 3. 私聊机器人，发送 One 显示的 `/pair …` 指令。在 Mac 上确认发送者，为指定项目选择权限。初次使用建议先选「仅看状态」。
 4. 发送 `/projects` 查看已授权项目。需要执行任务时，在 Mac 上选择「允许操作」，再用 `/list` 查看会话，或用 `/new P1` 按默认选择为项目 P1 新建会话。用 `/new claude P1` 或 `/new codex P1` 可单独指定本次的 Agent。
 
@@ -22,7 +22,7 @@ Rockshin 系列应用的公开插件市场。以下四个插件随 **Rockshin On
 
 ## 如何安装和更新
 
-本仓库公开展示条目、权限和审核记录。One 从应用自带的签名目录安装插件。从 0.2.0 升级到 0.2.1 后，请在「设置 → 插件 → 已安装」中更新「远程控制」和「微信 ClawBot」。升级 One 后，如出现「更新」提示，请停用或断开插件再更新。更新保留已保存的账号凭据。
+本仓库公开展示条目、权限和审核记录。One 从应用自带的签名目录安装插件。升级到 0.2.2 后，请在「设置 → 插件 → 已安装」中按提示原地更新。四个插件包已重新构建，从 0.2.1 升级时即使插件版本号不变也会显示「插件包已变更」。无需卸载，更新会保留钥匙串中的账号凭据。重新启用远程控制，连接渠道并按提示配对。
 
 This directory lists the official plugins bundled with Rockshin One. Install them in **Settings → Plugins**. Standalone downloads and online installation are not available yet.
 
