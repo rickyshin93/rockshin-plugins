@@ -1,0 +1,29 @@
+{
+  "name": "Rockshin Desktop",
+  "maintainer": "rickyshin93",
+  "distribution": "bundled",
+  "host": {
+    "name": "RockshinX",
+    "version": "0.3.0"
+  },
+  "manifest": {
+    "id": "rockshin.desktop",
+    "version": "0.3.0",
+    "api": 1,
+    "platform": "darwin-arm64",
+    "contributes": {
+      "desktop.automation@1": [
+        {
+          "id": "native",
+          "titleKey": "desktop.native"
+        }
+      ]
+    },
+    "permissions": [
+      "desktop.accessibility",
+      "desktop.background-input",
+      "desktop.launch",
+      "desktop.terminal-read"
+    ]
+  }
+}
