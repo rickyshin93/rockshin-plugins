@@ -1,6 +1,20 @@
 # Rockshin Plugins
 
-Rockshin 系列应用的公开插件市场。以下四个插件随 **Rockshin One 0.2.2** 提供，支持 Apple Silicon Mac，要求 macOS 13 或更高版本。
+Rockshin 系列应用的公开插件市场。插件随对应的应用分发，支持搭载 Apple 芯片的 Mac。
+
+## RockshinX 0.3.0
+
+| 插件 | 版本 | 用途与权限 |
+| --- | --- | --- |
+| [桌面操作](entries/rockshin.desktop/entry.json) | 0.3.0 | 输入 `/do` 在后台读取窗口、点击、拖拽、输入、打开应用或网页。支持读取终端和核对新开 Codex 的回答。 |
+
+[下载 RockshinX](https://github.com/rickyshin93/RockshinX-Releases/releases/tag/v0.3.0) · [权限与验证记录](reviews/rockshinx-0.3.0.md)
+
+插件随 RockshinX 安装和更新，默认开启。可在「设置 → 插件 → 插件 → 桌面操作」关闭。最低系统版本为 macOS 13，终端截图识别需要 macOS 14 或更高版本。请先核对目标窗口和授权内容，再允许应用读取或输入。
+
+## Rockshin One 0.2.2
+
+以下四个插件随 Rockshin One 提供，要求 macOS 13 或更高版本。
 
 [下载 Rockshin One](https://github.com/rickyshin93/rockshin-one-releases/releases/latest) · [本版验证记录](reviews/one-0.2.2.md) · [反馈问题](https://github.com/rickyshin93/rockshin-plugins/issues)
 
@@ -24,7 +38,7 @@ Rockshin 系列应用的公开插件市场。以下四个插件随 **Rockshin On
 
 本仓库公开展示条目、权限和审核记录。One 从应用自带的签名目录安装插件。升级到 0.2.2 后，请在「设置 → 插件 → 已安装」中按提示原地更新。四个插件包已重新构建，从 0.2.1 升级时即使插件版本号不变也会显示「插件包已变更」。无需卸载，更新会保留钥匙串中的账号凭据。重新启用远程控制，连接渠道并按提示配对。
 
-This directory lists the official plugins bundled with Rockshin One. Install them in **Settings → Plugins**. Standalone downloads and online installation are not available yet.
+RockshinX includes Desktop by default. Rockshin One installs its bundled plugins from **Settings → Plugins**. This directory provides metadata and verification records for both apps.
 
 ## 维护与反馈
 

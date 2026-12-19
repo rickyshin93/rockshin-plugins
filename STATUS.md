@@ -2,6 +2,8 @@
 
 ## Doing
 
+- Check Rockshin Desktop 0.3.0 against the signed RockshinX installer and update before publishing the entry.
+
 ## Next
 
 - Verify pairing and message delivery with live WeChat and Lark accounts.
